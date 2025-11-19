@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自动售货系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>自动售货系统</h1>
+        <div class="product-list">
+            <h2>商品列表</h2>
+            <ul id="products"></ul>
+        </div>
+        <div class="actions">
+            <h2>操作</h2>
+            <div class="action">
+                <h3>补货</h3>
+                <input type="text" id="restock-name" placeholder="商品名称">
+                <input type="number" id="restock-quantity" placeholder="数量">
+                <button onclick="restock()">补货</button>
+            </div>
+            <div class="action">
+                <h3>销售</h3>
+                <input type="text" id="sell-name" placeholder="商品名称">
+                <input type="number" id="sell-quantity" placeholder="数量">
+                <input type="number" id="sell-amount" placeholder="金额">
+                <button onclick="sell()">销售</button>
+            </div>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="Product.js"></script>
+    <script src="SellingMachine.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
